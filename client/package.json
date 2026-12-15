@@ -17,7 +17,7 @@
     "bootstrap": "^5.2.3",
     "crypto-browserify": "^3.12.0",
     "html-to-pdf": "^0.1.11",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.1",
     "moment": "^2.29.4",
     "path-browserify": "^1.0.1",
     "react": "^18.2.0",
